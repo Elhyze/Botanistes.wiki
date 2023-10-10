@@ -9,3 +9,18 @@ Nous nous efforcerons de suivre la trajectoire d'une poignée d'individus franç
 
 ## Phase exploratoire
 
+### La botanique (liste Wikipédia)
+* https://fr.wikipedia.org/wiki/Botanique (fr)
+* https://en.wikipedia.org/wiki/Botany (en)
+
+### Les botanistes (liste Wikipédia)
+* https://fr.wikipedia.org/wiki/Liste_de_botanistes (fr)
+
+### Liste Wikipédia spécifique aux botanistes français du XVIIIe
+* https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Botaniste_fran%C3%A7ais_du_XVIIIe_si%C3%A8cle (fr)
+* https://en.wikipedia.org/wiki/Category:18th-century_French_botanists (en)
+
+
+
+
+
