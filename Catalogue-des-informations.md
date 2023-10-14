@@ -17,7 +17,7 @@
 ## Expéditions
 
 * région(s) explorée(s)
-* nature du voyage
+* raison(s) du voyage
 * durée de l'expédition
 * année du retour
 
@@ -30,4 +30,4 @@
 
 
 
-[Botanistes XVIIIe siècle (fr, hol, en).xlsx](https://github.com/Elhyze/Botanistes/files/12905847/Botanistes.XVIIIe.siecle.fr.hol.en.xlsx)
+[Botanistes français XVIIIe siècle.xlsx](https://github.com/Elhyze/Botanistes/files/12906235/Botanistes.francais.XVIIIe.siecle.xlsx)
